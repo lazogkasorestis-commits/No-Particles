@@ -1,0 +1,39 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091"
+	},
+	"id": "NstPotato.no-particles",
+	"name": "No Particles",
+	"version": "v1.0.0",
+	"developer": "NstPotato",
+	"description": "Removes the player's particles (ship fire, ground dust, trails, etc.).",
+	"settings": {
+		"enabled": {
+			"type": "bool",
+			"name": "Enabled",
+			"default": true
+		},
+		"vehicle-particles": {
+			"type": "bool",
+			"name": "Ship / UFO / vehicle particles",
+			"description": "The fire and dust behind ships, UFOs and other vehicles.",
+			"default": true
+		},
+		"ground-particles": {
+			"type": "bool",
+			"name": "Ground & landing particles",
+			"default": true
+		},
+		"trail-particles": {
+			"type": "bool",
+			"name": "Trailing particles",
+			"default": true
+		},
+		"burst-particles": {
+			"type": "bool",
+			"name": "Dash / swing burst particles",
+			"default": true
+		}
+	}
+}
